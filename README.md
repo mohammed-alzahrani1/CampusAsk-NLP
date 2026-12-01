@@ -90,7 +90,7 @@ These are work assignments, not claims that each member has completed the work.
 | Mohammed Alzahrani | Question collection, labeling, cleaning, fixed train/test split | `data/review` |
 | Omar Alsharqi | Majority baseline and keyword rules | `feature/baseline-rules` |
 | Amro Hilal | Naive Bayes and lowercasing experiment | `feature/naive-bayes` |
-| Ayman Alghamdi | Evaluation, error analysis, report and presentation compilation | `analysis/evaluation` |
+| Ayman Alghamdi | Evaluation, error analysis | `analysis/evaluation` |
 | Ayman Omar | Code organization, README, GitHub setup, final packaging | `chore/repository-setup` |
 
 All members contribute to the final report and presentation. GitHub account names
