@@ -1,0 +1,5 @@
+setting,cv_accuracy
+"no lowercasing, unigrams",0.600
+"lowercasing, unigrams",0.537
+"no lowercasing, uni+bi",0.550
+"lowercasing, uni+bi",0.487
