@@ -40,4 +40,3 @@ Registration       0.91      0.62      0.74        16
     accuracy                           0.80        80
    macro avg       0.86      0.80      0.81        80
 weighted avg       0.86      0.80      0.81        80
-
