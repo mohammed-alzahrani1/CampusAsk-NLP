@@ -148,6 +148,14 @@ def main():
         results.append((acc, name, cfg))
         print(f"  {name:28s} {acc:.3f}")
 
+    cv_path = OUT_DIR / "cv_results_naive_bayes.csv"
+    with open(cv_path, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["setting", "cv_accuracy"])
+        for acc, name, cfg in results:
+            w.writerow([" ".join(name.split()), f"{acc:.3f}"])
+    print(f"CV results saved to {cv_path}")
+
     # Tie-break: prefer lowercasing and the simpler (unigram) model.
     best = max(results, key=lambda t: (t[0], t[2]["lowercase"], -t[2]["ngram_max"]))
     print(f"\nChosen setting: {best[1].strip()} (CV accuracy {best[0]:.3f})")
