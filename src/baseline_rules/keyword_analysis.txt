@@ -1,0 +1,66 @@
+﻿=== Keyword hits per true intent (training set) ===
+Hours         hours           -> {'Hours': 4, 'Registration': 1}
+Hours         open            -> {'Hours': 8}
+Hours         close           -> {'Hours': 3, 'Location': 1}
+Hours         closing         -> {}
+Hours         opening         -> {'Hours': 2}
+Hours         what time       -> {'Hours': 1}
+Hours         when does       -> {'Hours': 1, 'Registration': 1}
+Hours         schedule        -> {}
+Fees          fee             -> {'Fees': 5}
+Fees          fees            -> {'Fees': 2}
+Fees          tuition         -> {'Fees': 2}
+Fees          cost            -> {'Fees': 4}
+Fees          pay             -> {'Fees': 4}
+Fees          payment         -> {'Fees': 2}
+Fees          price           -> {}
+Fees          charge          -> {'Fees': 3}
+Fees          refund          -> {'Fees': 1}
+Fees          scholarship     -> {}
+Registration  register        -> {'Registration': 2}
+Registration  registration    -> {'Registration': 2}
+Registration  enroll          -> {'Fees': 1, 'Registration': 3}
+Registration  enrol           -> {'Fees': 1, 'Registration': 3}
+Registration  drop            -> {'Registration': 1}
+Registration  withdraw        -> {'Fees': 1, 'Registration': 1}
+Registration  add a course    -> {}
+Registration  sign up         -> {'Registration': 1}
+Registration  waitlist        -> {}
+Registration  deadline        -> {'Registration': 2}
+Location      where           -> {'Fees': 1, 'Location': 7, 'Contact': 1}
+Location      located         -> {'Location': 1}
+Location      location        -> {}
+Location      find            -> {'Location': 2, 'Contact': 1}
+Location      building        -> {'Location': 2}
+Location      room            -> {'Hours': 1, 'Location': 3}
+Location      floor           -> {'Location': 1}
+Location      directions      -> {}
+Location      campus map      -> {}
+Location      which building  -> {}
+Contact       contact         -> {'Contact': 3}
+Contact       email           -> {'Contact': 4}
+Contact       phone           -> {'Contact': 2}
+Contact       call            -> {'Contact': 2}
+Contact       reach           -> {'Location': 1, 'Contact': 2}
+Contact       number          -> {'Location': 1, 'Contact': 2}
+Contact       talk to         -> {}
+Contact       speak to        -> {'Contact': 1}
+Contact       office hours    -> {}
+
+=== Misclassified training questions ===
+[true=Fees | pred=Registration] Do they charge for an enrollment verification letter?
+[true=Location | pred=Contact] Which path should I take from the main gate to reach the engineering laboratories?
+[true=Location | pred=Hours] Is the registrar's office near the main entrance?
+[true=Location | pred=Hours] Hey, where's the closest campus bus stop?
+[true=Location | pred=Hours] Is the university bookshop inside the student center?
+[true=Registration | pred=Hours] What should I do if a required course is already full?
+[true=Registration | pred=Hours] How do I check whether my admission application has been accepted?
+[true=Registration | pred=Hours] When does the course withdrawal period end?
+[true=Registration | pred=Hours] Which documents must I submit when applying for undergraduate admission?
+[true=Registration | pred=Hours] Do new students need to confirm their admission through the online portal?
+[true=Registration | pred=Hours] Maximum credit hours this term?
+[true=Contact | pred=Hours] Can I send a direct message to the library staff?
+[true=Contact | pred=Hours] What is the best way to get in touch with the campus medical clinic?
+[true=Contact | pred=Location] Where can I find the administration office phone and email details?
+[true=Contact | pred=Hours] Hey, is there a live chat for technical help?
+[true=Contact | pred=Hours] Who can I message about a missing course grade?

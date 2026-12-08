@@ -1,0 +1,42 @@
+﻿Loaded 80 rows from CampusAsk_Train_80.csv
+Intent distribution:
+ intent
+Hours           16
+Fees            16
+Location        16
+Registration    16
+Contact         16
+Name: count, dtype: int64
+
+Majority class: Hours
+
+===== Majority Baseline =====
+Accuracy : 0.2000
+Macro-F1 : 0.0667
+              precision    recall  f1-score   support
+
+     Contact       0.00      0.00      0.00        16
+        Fees       0.00      0.00      0.00        16
+       Hours       0.20      1.00      0.33        16
+    Location       0.00      0.00      0.00        16
+Registration       0.00      0.00      0.00        16
+
+    accuracy                           0.20        80
+   macro avg       0.04      0.20      0.07        80
+weighted avg       0.04      0.20      0.07        80
+
+
+===== Keyword Rules =====
+Accuracy : 0.8000
+Macro-F1 : 0.8066
+              precision    recall  f1-score   support
+
+     Contact       0.92      0.69      0.79        16
+        Fees       1.00      0.94      0.97        16
+       Hours       0.55      1.00      0.71        16
+    Location       0.92      0.75      0.83        16
+Registration       0.91      0.62      0.74        16
+
+    accuracy                           0.80        80
+   macro avg       0.86      0.80      0.81        80
+weighted avg       0.86      0.80      0.81        80
