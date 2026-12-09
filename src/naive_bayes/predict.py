@@ -1,4 +1,9 @@
 """
+CampusAsk-NLP | Live demo of the selected Naive Bayes model.
+Usage (from the repo root):
+    python src/naive_bayes/predict.py
+    python src/naive_bayes/predict.py "What time does the library open?"
+
 Uses the selected setting: no lowercasing, unigrams, alpha = 1.
 Trains on the 80 training rows only.
 """
