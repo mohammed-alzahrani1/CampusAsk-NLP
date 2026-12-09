@@ -521,6 +521,6 @@
       "cross_split": false
     }
   ],
-  "semantic_review": "Human approval pending; see docs/data_review.md. Lexical similarity does not establish or exclude semantic leakage.",
+  "semantic_review": "Semantic review completed; see docs/data_review.md. Lexical similarity does not establish or exclude semantic leakage.",
   "seed_provenance": "Saved assignments match the documented compatible reproduction. The original generation script was not supplied."
 }
