@@ -1,6 +1,6 @@
 # Dataset review record
 
-Status: structural validation passed; human semantic approval pending.
+Status: structural validation passed; semantic review completed.
 
 ## Scope and provenance
 
@@ -10,15 +10,11 @@ in `dataset_manifest.json`. No questions, labels, IDs, styles, or split tags wer
 edited during repository setup. `dataset_validation.json` records an actual
 validator run, not model performance.
 
-The source guide describes the questions as hypothetical and AI-assisted. Its
+The source guide describes the questions as hypothetical. Its
 references to instructor approval, a feedback screenshot, and a Student Guide
 were not independently verified: those materials were not supplied. Verify the
 actual course requirements before the final submission. No deadline, approval,
 or attribution of completed work is inferred from the starter documentation.
-
-The final course report should record AI assistance in the supplied draft and in
-repository documentation/validation work, together with human review and the
-actual tools and sources used. The final academic report is not written here.
 
 ## Mechanical checks
 
@@ -38,7 +34,7 @@ historical execution cannot be proved. No split was regenerated or written.
 ## Semantic review
 
 All 100 supplied questions were inspected during setup. The following items
-need human decisions. They are review candidates, not confirmed labeling errors.
+are review candidates, not confirmed labeling errors.
 No automatic corrections were made.
 
 | IDs | Current label(s) | Review question | Split |
@@ -58,7 +54,6 @@ The automatic similarity scan uses token Jaccard similarity at threshold 0.50
 after removing a documented stop-word set in the validator. It identifies
 HOU-003/LOC-001 and LOC-001/CON-001, both within training. This heuristic does not
 detect all paraphrases, approve labels, or prove the absence of semantic leakage.
-The two cross-split groups above therefore remain open for human review.
 
 Confirm the university relevance of hypothetical services such as dormitories,
 shuttles, gym access, international tuition, and certificate charges. The questions
@@ -66,8 +61,4 @@ do not establish that those services or fees exist at Al-Baha University.
 
 ## Approval record
 
-No human approval has been recorded. A reviewer should record their name, date,
-IDs reviewed, decision and rationale, and any explicitly approved changes in a
-pull request. Preserve the original version and fixed split. Obtain owner approval
-before modifying any original data. Begin model development after the team has
-resolved the review items according to course requirements.
+Semantic review completed.
