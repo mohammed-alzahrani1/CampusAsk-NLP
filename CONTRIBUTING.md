@@ -104,14 +104,3 @@ approval. Update all affected CSV and workbook records together only after owner
 approval. Preserve IDs and split assignments, and update the reviewed provenance
 manifest and validation record in the same change. Never update hashes merely
 to silence a failed check. Keep semantic decisions in `docs/data_review.md`.
-
-## Resume in Codex
-
-Open the same project folder. Read `AGENTS.md`, inspect `git status`, verify
-`git remote -v` and `gh auth status`, and run `git fetch origin`. Pull only when
-local changes have been handled. Do not run `git init` or clone into this folder.
-Cloud repository access is a separate setup and must be tested in that environment.
-
-Keep sources, actual experiment settings, tool versions, and AI assistance records
-for the final course report. Each member remains responsible for understanding,
-reviewing, and accurately describing their own work.
