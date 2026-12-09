@@ -1,6 +1,5 @@
 """
 CampusAsk-NLP | Naive Bayes + lowercasing experiment
-Put this file in: src/naive_bayes/naive_bayes.py
 
 Usage (from the repo root):
     python src/naive_bayes/naive_bayes.py            # development: cross-validation on TRAIN only
