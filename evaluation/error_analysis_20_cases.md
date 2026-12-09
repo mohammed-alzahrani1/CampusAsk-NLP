@@ -29,14 +29,14 @@ proven causes. The test set is small (4 examples per intent), so results should 
 | keyword_rules | REG-014 | Registration → Hours | Weak registration wording |
 | keyword_rules | REG-016 | Registration → Hours | Ambiguous application wording |
 | keyword_rules | CON-008 | Contact → Hours | Contact synonym not covered |
-| nb_lowercase_on | FEE-015 | Fees → Contact | Overlapping payment/contact vocabulary |
-| nb_lowercase_on | CON-003 | Contact → Fees | Sparse contact examples / payment-word overlap |
+| nb_lowercase_on | FEE-015 | Fees → Contact | Unseen words / informal wording |
+| nb_lowercase_on | CON-003 | Contact → Fees | Unseen word / near-tie |
 | nb_lowercase_on | CON-008 | Contact → Fees | Contact synonym not covered |
 | nb_lowercase_off | HOU-004 | Hours → Contact | Capitalization sensitivity |
 | nb_lowercase_off | FEE-002 | Fees → Contact | Short question / capitalization sensitivity |
-| nb_lowercase_off | FEE-015 | Fees → Contact | Overlapping payment/contact vocabulary |
+| nb_lowercase_off | FEE-015 | Fees → Contact | Unseen words / informal wording |
 | nb_lowercase_off | LOC-018 | Location → Hours | Limited training vocabulary |
-| nb_lowercase_off | CON-003 | Contact → Fees | Sparse contact examples / payment-word overlap |
+| nb_lowercase_off | CON-003 | Contact → Fees | Unseen word / near-tie |
 | majority_baseline | FEE-002 | Fees → Hours | Majority-class bias |
 | majority_baseline | FEE-005 | Fees → Hours | Majority-class bias |
 | majority_baseline | FEE-010 | Fees → Hours | Majority-class bias |
@@ -80,15 +80,15 @@ proven causes. The test set is small (4 examples per intent), so results should 
 - **Question:** Hey, do I pay extra to retake an exam?
 - **Actual intent:** Fees
 - **Predicted intent:** Contact
-- **Category:** Overlapping payment/contact vocabulary
-- **Analysis:** The phrase 'pay extra' signals Fees, while the learned vocabulary can associate the short informal wording with Contact-related examples.
+- **Category:** Unseen words / informal wording
+- **Analysis:** The words 'extra' and 'retake' never appear in the training questions, so the model ignores them. Only 'pay' (seen in 2 Fees questions) points to Fees, while 'I', 'to', 'hey' and 'exam' appear more often in Contact questions.
 
 ### 6. nb_lowercase_on – CON-003
 - **Question:** Is there a WhatsApp number for student support?
 - **Actual intent:** Contact
 - **Predicted intent:** Fees
-- **Category:** Sparse contact examples / payment-word overlap
-- **Analysis:** The phrase 'WhatsApp number' is a contact request, but 'number' and short support wording can overlap with fee-related vocabulary in this small dataset.
+- **Category:** Unseen word / near-tie
+- **Analysis:** 'WhatsApp' never appears in the training questions, so the model ignores it. The remaining common words ('is', 'there', 'a', 'for') are slightly more frequent in Fees questions, and the Contact and Fees scores are almost equal.
 
 ### 7. nb_lowercase_on – CON-008
 - **Question:** Student customer service hotline?
@@ -115,8 +115,8 @@ proven causes. The test set is small (4 examples per intent), so results should 
 - **Question:** Hey, do I pay extra to retake an exam?
 - **Actual intent:** Fees
 - **Predicted intent:** Contact
-- **Category:** Overlapping payment/contact vocabulary
-- **Analysis:** The phrase 'pay extra' signals Fees, while the learned vocabulary can associate the short informal wording with Contact-related examples.
+- **Category:** Unseen words / informal wording
+- **Analysis:** The words 'extra' and 'retake' never appear in the training questions, so the model ignores them. Only 'pay' (seen in 2 Fees questions) points to Fees, while 'I', 'to', 'hey' and 'exam' appear more often in Contact questions.
 
 ### 11. nb_lowercase_off – LOC-018
 - **Question:** Is the postgraduate studies office in the north wing of the building?
@@ -129,8 +129,8 @@ proven causes. The test set is small (4 examples per intent), so results should 
 - **Question:** Is there a WhatsApp number for student support?
 - **Actual intent:** Contact
 - **Predicted intent:** Fees
-- **Category:** Sparse contact examples / payment-word overlap
-- **Analysis:** The phrase 'WhatsApp number' is a contact request, but 'number' and short support wording can overlap with fee-related vocabulary in this small dataset.
+- **Category:** Unseen word / near-tie
+- **Analysis:** 'WhatsApp' never appears in the training questions, so the model ignores it. The remaining common words ('is', 'there', 'a', 'for') are slightly more frequent in Fees questions, and the Contact and Fees scores are almost equal.
 
 ### 13. majority_baseline – FEE-002
 - **Question:** Fee for an official transcript?
