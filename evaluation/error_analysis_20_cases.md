@@ -21,6 +21,25 @@ proven causes. The test set is small (4 examples per intent), so results should 
 - The remaining errors are concentrated in Fees and Contact for the lowercased Naive Bayes model.
 - The training set has only 16 examples per intent, which limits coverage of synonyms, informal expressions, and ambiguous wording.
 
+## Error type summary
+
+The 20 analyzed error instances grouped by error type (also saved in `error_type_summary.csv`).
+
+| Error type | Count | Question IDs | Models |
+|---|---:|---|---|
+| Majority-class bias | 8 | FEE-002, FEE-005, FEE-010, LOC-004, LOC-014, REG-009, CON-002, CON-008 | majority_baseline |
+| Contact synonym not covered | 2 | CON-008 | keyword_rules, nb_lowercase_on |
+| Unseen words / informal wording | 2 | FEE-015 | nb_lowercase_on, nb_lowercase_off |
+| Unseen word / near-tie | 2 | CON-003 | nb_lowercase_on, nb_lowercase_off |
+| Capitalization-related | 2 | HOU-004, FEE-002 | nb_lowercase_off |
+| Missing location cue | 1 | LOC-014 | keyword_rules |
+| Weak registration wording | 1 | REG-014 | keyword_rules |
+| Ambiguous application wording | 1 | REG-016 | keyword_rules |
+| Limited training vocabulary | 1 | LOC-018 | nb_lowercase_off |
+| **Total** | **20** | | |
+
+"Capitalization-related" combines the two categories "Capitalization sensitivity" (HOU-004) and "Short question / capitalization sensitivity" (FEE-002).
+
 ## Twenty analyzed error instances
 
 | Model | ID | True → Predicted | Error category |
