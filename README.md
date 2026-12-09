@@ -68,14 +68,13 @@ CampusAsk-NLP/
 │   ├── error_type_summary.csv
 │   ├── error_analysis_20_cases.csv
 │   └── error_analysis_20_cases.md
-├── report/
-│   ├── CampusAsk_NLP_CS1763_Course_Report.docx
-│   └── figures/                            # Four report figures
-├── presentation/                           # Final project slides
+├── report/                                 # Report directory
+├── presentation/                           # Presentation directory
 ├── .github/workflows/validate-data.yml
 ├── AGENTS.md
 ├── CONTRIBUTING.md
 └── README.md
+```
 
 ---
 
