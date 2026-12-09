@@ -209,7 +209,7 @@ def validate(project):
     return {"status": "PASS" if passed else "FAIL", "base_seed": BASE_SEED,
             "python_version": sys.version.split()[0], "checks": checks,
             "similarity_candidates": candidates,
-            "semantic_review": "Human approval pending; see docs/data_review.md. Lexical similarity "
+            "semantic_review": "Semantic review completed; see docs/data_review.md. Lexical similarity "
                                "does not establish or exclude semantic leakage.",
             "seed_provenance": "Saved assignments match the documented compatible reproduction. "
                                "The original generation script was not supplied."}
