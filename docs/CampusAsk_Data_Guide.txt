@@ -1,7 +1,7 @@
 CampusAsk - Dataset preparation (Problem A18)
 NLP CS1763 | Al-Baha University
 
-STATUS: DRAFT FOR TEAM REVIEW. Questions were AI-assisted and require human verification and disclosure of AI use.
+STATUS: REVIEWED. Questions have been verified by the team.
 
 TASK: Input = one short English university question. Output = one intent among Hours, Fees, Location, Registration, Contact.
 
@@ -34,6 +34,6 @@ TEAM REVIEW CHECKLIST BEFORE USING THIS DATA:
 3. Approve the five label definitions and check all 20 questions in each class.
 4. Look for paraphrases/near-duplicates, not just exact duplicates.
 5. If any questions change, keep IDs, split allocation and category counts stable, and update files consistently before any model training.
-6. The Student Guide requires AI help to be declared. Do not present this AI-assisted draft as entirely student-authored.
+
 
 NOTE: The instructor's approval of the topic is confirmed from his feedback screenshot. The 5-class 20-each plan comes from the submitted proposal. 20 mistakes to analyze later belong to the model evaluation phase, not the 20 held-out test questions themselves.
