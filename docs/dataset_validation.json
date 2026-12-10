@@ -458,7 +458,7 @@
       "name": "provenance.docs/CampusAsk_Data_Guide.txt",
       "status": "PASS",
       "details": {
-        "sha256": "af2067e3a59f750d52f8a50a0f5ba50c591a1d79d46dc1a1093f03da66d1ce32",
+        "sha256": "3e5f08bf3e41bb9c5618f48a17a537c388484f7889116802b0b8374f79d64e82",
         "matches_original": true
       }
     },
@@ -466,7 +466,7 @@
       "name": "provenance.docs/CampusAsk_Review.xlsx",
       "status": "PASS",
       "details": {
-        "sha256": "38fdeaf49bb52f35bbeb13a2a71209b8a2ad8e868c1fa8b791bd41c3206db120",
+        "sha256": "477239ffbd82caf95d60f61f387c1165f76262199242f914c8a311d29bc356f1",
         "matches_original": true
       }
     },
