@@ -139,6 +139,8 @@ python evaluation/evaluate.py --check
 
 ## Results Summary (`CampusAsk_Test_20.csv`)
 
+The held-out test set was used only once, for the final evaluation of the already-selected models; model selection used only the training set with 5-fold cross-validation.
+
 ### Overall Model Comparison (Held-Out Test Set, $N = 20$)
 
 | Model | Settings | Training-set accuracy (Majority, Keyword Rules) | 5-fold CV accuracy (Naive Bayes only) | Test Accuracy | Macro-F1 | Errors (out of 20) |
